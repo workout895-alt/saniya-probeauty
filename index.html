@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saniya_probeauty — студия перманентного макияжа | Алматы, мкр-н Жетысу-3, 24</title>
+  <meta name="description" content="Saniya_probeauty, студия перманентного макияжа в Алматы (Ауэзовский район, мкр-н Жетысу-3, 24, 8 кабинет, 2 этаж). Перманентный макияж, удаление перманента и татуировок, ресницы и брови. Рейтинг 4,4 на 2ГИС. Запись: +7 777 572 36 85.">
+  <meta property="og:title" content="Saniya_probeauty — студия перманентного макияжа | Алматы">
+  <meta property="og:description" content="Перманентный макияж, удаление перманента и татуировок, ресницы и брови. 4,4 ★ на 2ГИС. Ежедневно 10:00–22:00 по записи. мкр-н Жетысу-3, 24.">
+  <meta property="og:image" content="assets/hero_salon.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fcf9f6;
+      --bg-soft: #f5ede6;
+      --surface: #ffffff;
+      --plum: #3d282b;
+      --plum-hover: #53383c;
+      --gold: #c5985f;
+      --gold-dark: #a87946;
+      --rose: #b6747a;
+      --text: #2e1f21;
+      --text-muted: #6e5a5c;
+      --border: #ebe0d8;
+      --border-gold: rgba(197, 152, 95, 0.34);
+      --shadow-sm: 0 10px 30px rgba(61, 40, 43, 0.05);
+      --shadow-md: 0 24px 56px rgba(61, 40, 43, 0.11);
+      --radius-lg: 26px;
+      --radius-md: 18px;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 75% 45% at 50% -5%, rgba(197, 152, 95, 0.14) 0%, transparent 65%),
+        radial-gradient(circle 480px at 94% 26%, rgba(182, 116, 122, 0.10) 0%, transparent 70%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    .header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(252, 249, 246, 0.92); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; height: 78px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-logo {
+      width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
+      border: 1px solid var(--border-gold);
+    }
+    .brand-title { font-family: var(--font-serif); font-weight: 700; font-size: 1.4rem; line-height: 1.05; color: var(--plum); }
+    .brand-sub { font-size: 0.74rem; color: var(--gold-dark); font-weight: 600; letter-spacing: 0.02em; }
+
+    .nav { display: flex; align-items: center; gap: 24px; font-size: 0.9rem; font-weight: 500; color: var(--text-muted); }
+    .nav a:hover { color: var(--plum); }
+
+    .header-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+    .header-hours { text-align: right; font-size: 0.76rem; color: var(--text-muted); line-height: 1.3; }
+    .header-hours strong { display: block; color: #15803d; font-weight: 600; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 25px; border-radius: 999px;
+      font-family: var(--font-sans); font-size: 0.9rem; font-weight: 600;
+      cursor: pointer; border: 1px solid transparent; transition: all 0.2s ease; white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-plum { background: var(--plum); color: #fff; box-shadow: 0 8px 22px rgba(61, 40, 43, 0.2); }
+    .btn-plum:hover { background: var(--plum-hover); transform: translateY(-1px); }
+    .btn-gold { background: linear-gradient(135deg, #d3a76f 0%, #b5844a 100%); color: #fff; box-shadow: 0 8px 22px rgba(181, 132, 74, 0.28); }
+    .btn-gold:hover { transform: translateY(-1px); box-shadow: 0 12px 28px rgba(181, 132, 74, 0.36); }
+    .btn-outline { background: var(--surface); color: var(--plum); border-color: var(--border-gold); }
+    .btn-outline:hover { background: var(--bg-soft); border-color: var(--gold-dark); }
+
+    /* Hero */
+    .hero { padding: 52px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 44px; align-items: center; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 15px; border-radius: 999px;
+      background: var(--surface); border: 1px solid var(--border-gold);
+      font-size: 0.8rem; font-weight: 600; color: var(--gold-dark); margin-bottom: 18px;
+    }
+    .hero-title {
+      font-family: var(--font-serif); font-weight: 600;
+      font-size: clamp(2.4rem, 4.5vw, 3.7rem); line-height: 1.06;
+      color: var(--plum); margin-bottom: 18px;
+    }
+    .hero-title em { font-style: italic; color: var(--gold-dark); }
+    .hero-desc { font-size: 1rem; color: var(--text-muted); max-width: 550px; margin-bottom: 26px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .hero-facts { display: flex; flex-wrap: wrap; gap: 10px; }
+    .fact-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 8px 14px; border-radius: 999px;
+      background: var(--surface); border: 1px solid var(--border);
+      font-size: 0.83rem; color: var(--text-muted);
+    }
+    .fact-pill strong { color: var(--plum); font-weight: 700; }
+
+    .hero-card {
+      background: var(--surface); border-radius: 28px; padding: 14px;
+      border: 1px solid var(--border); box-shadow: var(--shadow-md);
+      max-width: 480px; width: 100%; margin-left: auto;
+    }
+    .hero-media {
+      position: relative; aspect-ratio: 4 / 3.4; border-radius: 20px;
+      overflow: hidden; background: var(--bg-soft);
+    }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-glass {
+      position: absolute; left: 14px; right: 14px; bottom: 14px;
+      background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px);
+      border: 1px solid var(--border-gold); border-radius: 16px;
+      padding: 13px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .hero-glass-title { font-size: 0.84rem; font-weight: 700; color: var(--plum); }
+    .hero-glass-sub { font-size: 0.76rem; color: var(--gold-dark); font-weight: 600; }
+
+    /* Sections */
+    .section { padding: 66px 0; }
+    .section-head { text-align: center; max-width: 680px; margin: 0 auto 40px; }
+    .section-tag {
+      display: inline-block; padding: 5px 14px; border-radius: 999px;
+      background: var(--bg-soft); color: var(--gold-dark); border: 1px solid var(--border-gold);
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 12px;
+    }
+    .section-title { font-family: var(--font-serif); font-size: clamp(2rem, 3.6vw, 2.85rem); font-weight: 600; color: var(--plum); line-height: 1.12; margin-bottom: 10px; }
+    .section-sub { color: var(--text-muted); font-size: 0.96rem; }
+
+    /* Featured Works */
+    .works-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .work-card {
+      background: var(--surface); border-radius: var(--radius-lg);
+      border: 1px solid var(--border); overflow: hidden;
+      box-shadow: var(--shadow-sm); cursor: pointer; transition: transform 0.22s ease, box-shadow 0.22s ease;
+      display: flex; flex-direction: column;
+    }
+    .work-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .work-media { aspect-ratio: 4 / 5; overflow: hidden; background: var(--bg-soft); }
+    .work-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
+    .work-card:hover .work-media img { transform: scale(1.03); }
+    .work-body { padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; }
+    .work-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .work-title { font-weight: 700; font-size: 1rem; color: var(--plum); }
+    .work-tag { font-size: 0.74rem; color: var(--gold-dark); background: var(--bg-soft); padding: 4px 10px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+    .work-desc { font-size: 0.85rem; color: var(--text-muted); }
+
+    /* Catalog & Interactive Price List */
+    .price-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .price-tab {
+      padding: 10px 20px; border-radius: 999px;
+      border: 1px solid var(--border-gold); background: var(--surface);
+      color: var(--text-muted); font-family: var(--font-sans); font-size: 0.88rem; font-weight: 600;
+      cursor: pointer; transition: all 0.18s ease;
+    }
+    .price-tab.active, .price-tab:hover { background: var(--plum); color: #fff; border-color: var(--plum); }
+
+    .price-panel {
+      display: none; max-width: 920px; margin: 0 auto;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 12px 26px; box-shadow: var(--shadow-sm);
+    }
+    .price-panel.active { display: block; }
+    .price-group-title {
+      font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--gold-dark); padding: 18px 8px 6px; border-bottom: 1px solid var(--border);
+    }
+    .price-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 16px 8px; border-bottom: 1px dashed var(--border);
+      cursor: pointer; border-radius: 12px; transition: background-color 0.18s ease;
+    }
+    .price-row:hover { background: rgba(245, 237, 230, 0.45); }
+    .price-row.selected { background: rgba(245, 237, 230, 0.85); }
+    .price-row:last-child { border-bottom: none; }
+    .price-check-wrap { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .price-checkbox { width: 20px; height: 20px; accent-color: var(--plum); cursor: pointer; flex-shrink: 0; }
+    .price-info h4 { font-size: 0.98rem; font-weight: 600; color: var(--plum); }
+    .price-info p { font-size: 0.82rem; color: var(--text-muted); margin-top: 2px; }
+    .price-val { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 700; color: var(--gold-dark); white-space: nowrap; flex-shrink: 0; }
+
+    .price-summary-bar {
+      max-width: 920px; margin: 18px auto 0;
+      background: var(--plum); color: #fff;
+      border-radius: 20px; padding: 18px 26px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      box-shadow: var(--shadow-md);
+    }
+    .price-summary-text { font-size: 0.94rem; font-weight: 500; }
+    .price-summary-text strong { color: #f5d39f; }
+
+    /* Interior & Advantages */
+    .split-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; align-items: center; }
+    .interior-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 12px; box-shadow: var(--shadow-sm);
+    }
+    .interior-card img { border-radius: 18px; aspect-ratio: 4 / 4.2; object-fit: cover; width: 100%; }
+    .features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .feature-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 22px 20px; box-shadow: var(--shadow-sm);
+    }
+    .feature-ico {
+      width: 42px; height: 42px; border-radius: 12px; background: var(--bg-soft);
+      display: grid; place-items: center; font-size: 1.2rem; margin-bottom: 12px;
+    }
+    .feature-card h3 { font-size: 1rem; font-weight: 700; color: var(--plum); margin-bottom: 6px; }
+    .feature-card p { font-size: 0.86rem; color: var(--text-muted); }
+
+    /* Contacts */
+    .contact-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 26px; align-items: stretch; }
+    .contact-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 34px; box-shadow: var(--shadow-sm);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 24px;
+    }
+    .contact-list { display: grid; gap: 16px; }
+    .contact-item { display: flex; gap: 14px; align-items: flex-start; }
+    .contact-ico {
+      width: 40px; height: 40px; border-radius: 12px; background: var(--bg-soft);
+      display: grid; place-items: center; flex-shrink: 0; font-size: 1.05rem;
+    }
+    .contact-item span { display: block; font-size: 0.74rem; color: var(--gold-dark); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; }
+    .contact-item strong { font-size: 0.96rem; color: var(--plum); font-weight: 600; }
+
+    .brand-showcase {
+      background: linear-gradient(145deg, #3d282b 0%, #2a1a1d 100%);
+      color: #fff; border-radius: var(--radius-lg); padding: 34px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; gap: 16px; box-shadow: var(--shadow-md);
+    }
+    .brand-showcase img { width: 140px; height: 140px; border-radius: 50%; border: 2px solid var(--gold); }
+    .brand-showcase h3 { font-family: var(--font-serif); font-size: 2rem; color: #f5d39f; }
+    .brand-showcase p { font-size: 0.9rem; color: #e2d5d1; max-width: 340px; }
+    .pay-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+    .pay-chip { padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); font-size: 0.78rem; }
+
+    /* Footer */
+    .footer { border-top: 1px solid var(--border); padding: 28px 0 92px; background: rgba(255, 255, 255, 0.6); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; font-size: 0.85rem; color: var(--text-muted); }
+
+    .mobile-cta {
+      display: none; position: fixed; left: 14px; right: 14px; bottom: 14px; z-index: 45;
+      background: var(--plum); color: #fff; padding: 14px 20px; border-radius: 999px;
+      font-weight: 700; font-size: 0.94rem; text-align: center;
+      box-shadow: 0 12px 28px rgba(61, 40, 43, 0.35);
+    }
+
+    /* Modal & Lightbox */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 60;
+      background: rgba(34, 20, 22, 0.62); backdrop-filter: blur(6px);
+      display: none; align-items: center; justify-content: center; padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--surface); border-radius: var(--radius-lg);
+      border: 1px solid var(--border); padding: 28px; width: 100%; max-width: 450px; position: relative;
+      box-shadow: var(--shadow-md);
+    }
+    .modal-close {
+      position: absolute; top: 16px; right: 16px; width: 34px; height: 34px;
+      border-radius: 50%; border: 1px solid var(--border); background: var(--bg-soft);
+      color: var(--plum); font-size: 1rem; cursor: pointer;
+    }
+    .modal-box h3 { font-family: var(--font-serif); font-size: 1.9rem; color: var(--plum); margin-bottom: 6px; }
+    .modal-box p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 18px; }
+    .form-field { margin-bottom: 14px; }
+    .form-field label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--plum); margin-bottom: 6px; }
+    .form-field input {
+      width: 100%; padding: 12px 14px; border-radius: 12px;
+      border: 1px solid var(--border-gold); font-family: var(--font-sans);
+      font-size: 0.92rem; color: var(--plum); background: var(--bg);
+    }
+    .lightbox-img { max-width: 92vw; max-height: 86vh; border-radius: 20px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); }
+
+    @media (max-width: 960px) {
+      .nav, .header-hours { display: none; }
+      .hero-grid, .split-grid, .contact-grid { grid-template-columns: 1fr; }
+      .hero-card { margin: 0 auto; }
+      .works-grid { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
+      .features-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .brand-title { font-size: 1.16rem; }
+      .brand-sub { font-size: 0.68rem; }
+      .header .btn-plum { padding: 9px 14px; font-size: 0.8rem; }
+      .hero { padding: 30px 0 46px; }
+      .section { padding: 46px 0; }
+      .price-panel { padding: 8px 14px; }
+      .price-row { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .price-summary-bar { flex-direction: column; align-items: stretch; text-align: center; }
+      .contact-grid > * { min-width: 0; }
+      .contact-card, .brand-showcase { padding: 22px 18px; }
+      .btn { white-space: normal; max-width: 100%; }
+      .mobile-cta { display: block; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.svg" alt="Логотип Saniya_probeauty" class="brand-logo">
+        <div>
+          <div class="brand-title">Saniya_probeauty</div>
+          <div class="brand-sub">Студия перманентного макияжа • Ауэзовский район, Алматы</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#featured">Работы</a>
+        <a href="#prices">Услуги и прайс</a>
+        <a href="#about">О студии</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="header-hours">
+          <strong>Ежедневно 10:00–22:00</strong>
+          По предварительной записи
+        </div>
+        <button type="button" class="btn btn-plum" onclick="openBooking('Запись в студию Saniya_probeauty')">Записаться</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">✨ Студия перманентного макияжа • мкр-н Жетысу-3, Алматы • 4,4 ★ (109 оценок)</div>
+          <h1 class="hero-title">
+            Saniya_probeauty — <em>студия перманентного макияжа</em>
+          </h1>
+          <p class="hero-desc">
+            Алматы, Ауэзовский район, микрорайон Жетысу-3, 24, 8 кабинет, 2 этаж. Перманентный макияж, удаление перманента и татуировок, а также ресницы и брови: наращивание, ламинирование, окрашивание и коррекция. Рейтинг 4,4 на 2ГИС.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/77775723685?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Saniya_probeauty." target="_blank" rel="noopener" class="btn btn-gold">Записаться в WhatsApp</a>
+            <button type="button" class="btn btn-outline" onclick="openBooking('Консультация и запись в студию')">Быстрая заявка</button>
+          </div>
+          <div class="hero-facts">
+            <div class="fact-pill"><span>⭐</span><span>Рейтинг</span><strong>4,4 · 109 оценок 2ГИС</strong></div>
+            <div class="fact-pill"><span>✨</span><span>Перманентный макияж</span><strong>+ удаление</strong></div>
+            <div class="fact-pill"><span>👁</span><span>Ресницы и брови</span><strong>наращивание · ламинирование</strong></div>
+            <div class="fact-pill"><span>🕒</span><span>График</span><strong>10:00–22:00 ежедневно</strong></div>
+            <div class="fact-pill"><span>📍</span><span>мкр-н Жетысу-3</span><strong>24 · 8 каб. · 2 этаж</strong></div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-media">
+            <img src="assets/hero_salon.jpg" alt="Работа студии Saniya_probeauty из карточки 2ГИС">
+            <div class="hero-glass">
+              <div>
+                <div class="hero-glass-title">SANIYA_PROBEAUTY</div>
+                <div class="hero-glass-sub">мкр-н Жетысу-3, 24 • 8 кабинет • 2 этаж</div>
+              </div>
+              <button type="button" class="btn btn-plum" style="padding:9px 16px;font-size:0.82rem;" onclick="openBooking('Консультация и подбор процедуры')">Запись</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Фотографии из 2ГИС</span>
+          <h2 class="section-title">Работы студии</h2>
+          <p class="section-desc">Реальные фото из карточки Saniya_probeauty на 2ГИС. Нажмите, чтобы рассмотреть в полном размере.</p>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card" onclick="openLightbox('assets/pinned_1.jpg')">
+            <div class="work-media">
+              <img src="assets/pinned_1.jpg" alt="Результат работы студии перманентного макияжа, фото из 2ГИС">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <div class="work-title">До / после</div>
+                <span class="work-tag">Перманентный макияж</span>
+              </div>
+              <p class="work-desc">Фото «до и после» из карточки студии на 2ГИС.</p>
+            </div>
+          </article>
+
+          <article class="work-card" onclick="openLightbox('assets/pinned_2.jpg')">
+            <div class="work-media">
+              <img src="assets/pinned_2.jpg" alt="Работа студии перманентного макияжа, фото из 2ГИС">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <div class="work-title">Работы мастеров</div>
+                <span class="work-tag">Аккуратно и красиво</span>
+              </div>
+              <p class="work-desc">Фотография из карточки студии на 2ГИС.</p>
+            </div>
+          </article>
+
+          <article class="work-card" onclick="openLightbox('assets/pinned_3.jpg')">
+            <div class="work-media">
+              <img src="assets/pinned_3.jpg" alt="Работа студии Saniya_probeauty, фото из 2ГИС">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <div class="work-title">Результаты процедур</div>
+                <span class="work-tag">Фото из 2ГИС</span>
+              </div>
+              <p class="work-desc">Фотография из карточки студии на 2ГИС.</p>
+            </div>
+          </article>
+        </div>
+
+        <p style="text-align:center;margin-top:24px;color:var(--text-muted);font-size:0.9rem;">
+          <a href="https://2gis.kz/almaty/firm/70000001110301682/tab/photos" target="_blank" rel="noopener" style="color:var(--gold-dark);font-weight:600;">Все фото в 2ГИС →</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="prices" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge">Услуги и прайс</span>
+          <h2 class="section-title">Услуги студии Saniya_probeauty</h2>
+          <p class="section-desc">Отметьте нужные услуги чекбоксами — список вы увидите и сможете отправить заявку в WhatsApp. <strong>Цены уточняются у администратора.</strong></p>
+        </div>
+
+        <div class="price-tabs">
+          <button type="button" class="price-tab active" data-tab="permanent">Перманентный макияж</button>
+          <button type="button" class="price-tab" data-tab="removal">Удаление</button>
+          <button type="button" class="price-tab" data-tab="lashes">Ресницы и брови</button>
+        </div>
+
+        <div class="price-panel active" id="tab-permanent">
+          <div class="price-group-title">Перманентный макияж · цена не опубликована в 2ГИС</div>
+          <label class="price-row">
+            <div class="price-check-wrap">
+              <input type="checkbox" class="price-checkbox" data-service="Перманентный макияж" data-price="0">
+              <div class="price-info"><h4>Перманентный макияж</h4><p>Точные процедуры, техника и оттенок подбираются индивидуально; цена не указана в карточке 2ГИС</p></div>
+            </div>
+            <span class="price-val">цена не указана</span>
+          </label>
+        </div>
+
+        <div class="price-panel" id="tab-removal">
+          <div class="price-group-title">Удаление · цена не опубликована в 2ГИС</div>
+          <label class="price-row">
+            <div class="price-check-wrap">
+              <input type="checkbox" class="price-checkbox" data-service="Удаление перманента" data-price="0">
+              <div class="price-info"><h4>Удаление перманента</h4></div>
+            </div>
+            <span class="price-val">цена не указана</span>
+          </label>
+          <label class="price-row">
+            <div class="price-check-wrap">
+              <input type="checkbox" class="price-checkbox" data-service="Удаление татуировок" data-price="0">
+              <div class="price-info"><h4>Удаление татуировок</h4></div>
+            </div>
+            <span class="price-val">цена не указана</span>
+          </label>
+        </div>
+
+        <div class="price-panel" id="tab-lashes">
+          <div class="price-group-title">Ресницы и брови · цена не опубликована в 2ГИС</div>
+          <label class="price-row">
+            <div class="price-check-wrap">
+              <input type="checkbox" class="price-checkbox" data-service="Коррекция бровей" data-price="0">
+              <div class="price-info"><h4>Коррекция бровей</h4></div>
+            </div>
+            <span class="price-val">цена не указана</span>
+          </label>
+          <label class="price-row">
+            <div class="price-check-wrap">
+              <input type="checkbox" class="price-checkbox" data-service="Окрашивание бровей" data-price="0">
+              <div class="price-info"><h4>Окрашивание бровей</h4></div>
+            </div>
+            <span class="price-val">цена не указана</span>
+          </label>
+          <label class="price-row">
+            <div class="price-check-wrap">
+              <input type="checkbox" class="price-checkbox" data-service="Ламинирование бровей" data-price="0">
+              <div class="price-info"><h4>Ламинирование бровей</h4></div>
+            </div>
+            <span class="price-val">цена не указана</span>
+          </label>
+          <label class="price-row">
+            <div class="price-check-wrap">
+              <input type="checkbox" class="price-checkbox" data-service="Наращивание ресниц" data-price="0">
+              <div class="price-info"><h4>Наращивание ресниц</h4></div>
+            </div>
+            <span class="price-val">цена не указана</span>
+          </label>
+          <label class="price-row">
+            <div class="price-check-wrap">
+              <input type="checkbox" class="price-checkbox" data-service="Ламинирование ресниц" data-price="0">
+              <div class="price-info"><h4>Ламинирование ресниц</h4></div>
+            </div>
+            <span class="price-val">цена не указана</span>
+          </label>
+          <label class="price-row">
+            <div class="price-check-wrap">
+              <input type="checkbox" class="price-checkbox" data-service="Окрашивание ресниц" data-price="0">
+              <div class="price-info"><h4>Окрашивание ресниц</h4></div>
+            </div>
+            <span class="price-val">цена не указана</span>
+          </label>
+        </div>
+
+        <div class="price-summary-bar">
+          <div class="price-summary-text" id="selectedSummary">Отметьте нужные услуги для заявки в WhatsApp</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-gold" style="padding:11px 22px;" onclick="bookSelected()">Записаться в WhatsApp</button>
+          </div>
+        </div>
+
+        <p style="max-width:920px;margin:16px auto 0;text-align:center;color:var(--text-muted);font-size:0.86rem;line-height:1.55;">
+          ℹ️ В карточке 2ГИС <strong>прайс-лист не опубликован</strong>: вкладка «Цены» предлагает добавить цены, а в фотографиях нет прайс-листа. Поэтому суммы <strong>не указываются</strong> и не выдумываются — уточняйте цену у администратора при записи.
+          <a href="https://2gis.kz/almaty/firm/70000001110301682/tab/menu" target="_blank" rel="noopener" style="color:var(--gold-dark);font-weight:600;">Вкладка «Цены» 2ГИС ↗</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container split-grid">
+        <div class="interior-card">
+          <img src="assets/salon_entrance.jpg" alt="Saniya_probeauty — вход в студию перманентного макияжа в Алматы">
+        </div>
+        <div>
+          <span class="section-tag">О студии и сервисе</span>
+          <h2 class="section-title" style="margin-bottom:22px;">Почему выбирают Saniya_probeauty</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-ico">⭐</div>
+              <h3>4,4 из 5 в 2ГИС</h3>
+              <p>109 оценок и 93 отзыва гостей. Часто отмечают аккуратность, результат и профессионализм мастеров.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-ico">✨</div>
+              <h3>Перманентный макияж</h3>
+              <p>Студия перманентного макияжа, удаление перманента и татуировок, работы с ресницами и бровями.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-ico">📍</div>
+              <h3>Удобная локация</h3>
+              <p>Ауэзовский район, мкр-н Жетысу-3, 24, 8 кабинет, 2 этаж. Ежедневно 10:00–22:00 по предварительной записи.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-ico">💳</div>
+              <h3>Оплата</h3>
+              <p>Наличный расчёт, оплата через банк и по QR-коду.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <div>
+            <span class="section-tag">Контакты в Алматы</span>
+            <h2 class="section-title" style="font-size:34px;margin-bottom:20px;">Ауэзовский район, мкр-н Жетысу-3</h2>
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-ico">📍</div>
+                <div>
+                  <span>Адрес</span>
+                  <strong>Алматы, Ауэзовский район, микрорайон Жетысу-3, 24, 8 кабинет, 2 этаж (индекс 050063)</strong>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-ico">🕒</div>
+                <div>
+                  <span>График работы (по записи)</span>
+                  <strong>Ежедневно 10:00–22:00</strong>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-ico">📞</div>
+                <div>
+                  <span>Телефон / WhatsApp</span>
+                  <strong><a href="tel:+77775723685">+7 (777) 572-36-85</a></strong>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-ico">💬</div>
+                <div>
+                  <span>Соцсети</span>
+                  <strong>Instagram <a href="https://instagram.com/saniya_probeauty" target="_blank" rel="noopener">@saniya_probeauty</a> • Telegram <a href="https://t.me/SANIYA_PROBEAUTY" target="_blank" rel="noopener">@SANIYA_PROBEAUTY</a></strong>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-ico">💳</div>
+                <div>
+                  <span>Оплата</span>
+                  <strong>Наличный расчёт, оплата через банк, QR-код</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a href="https://wa.me/77775723685" target="_blank" rel="noopener" class="btn btn-gold">Написать в WhatsApp</a>
+            <button type="button" class="btn btn-plum" onclick="openBooking('Запись в студию Saniya_probeauty')">Оставить заявку</button>
+            <a href="https://2gis.kz/almaty/firm/70000001110301682" target="_blank" rel="noopener" class="btn btn-outline">2ГИС ↗</a>
+          </div>
+        </div>
+
+        <div class="brand-showcase">
+          <img src="assets/logo.svg" alt="Логотип Saniya_probeauty">
+          <h3>Saniya_probeauty</h3>
+          <p>Студия перманентного макияжа. Актуальные работы, фото и новости — в Instagram.</p>
+          <div class="pay-chips">
+            <span class="pay-chip">Наличные</span>
+            <span class="pay-chip">Банк</span>
+            <span class="pay-chip">QR-код</span>
+          </div>
+          <a href="https://instagram.com/saniya_probeauty" target="_blank" rel="noopener" class="btn btn-gold" style="margin-top:6px;">Instagram @saniya_probeauty ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>Saniya_probeauty</strong> • Студия перманентного макияжа</div>
+      <div>Алматы, Ауэзовский район, мкр-н Жетысу-3, 24, 8 кабинет, 2 этаж • Ежедневно 10:00–22:00</div>
+      <div><a href="tel:+77775723685">+7 (777) 572-36-85</a></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/77775723685?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Saniya_probeauty." target="_blank" rel="noopener" class="mobile-cta">Записаться в WhatsApp</a>
+
+  <div class="modal-backdrop" id="bookingModal" onclick="if(event.target===this) closeBooking()">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="closeBooking()" aria-label="Закрыть">✕</button>
+      <h3>Запись в Saniya_probeauty</h3>
+      <p>Укажите имя и удобное время — сразу передадим заявку администратору в WhatsApp.</p>
+      <form onsubmit="submitBooking(event)">
+        <div class="form-field">
+          <label for="clientName">Ваше имя</label>
+          <input type="text" id="clientName" placeholder="Например, Мадина" required>
+        </div>
+        <div class="form-field">
+          <label for="serviceInput">Выбранные услуги</label>
+          <input type="text" id="serviceInput" value="Консультация / запись" required>
+        </div>
+        <div class="form-field">
+          <label for="visitTime">Удобный день и время</label>
+          <input type="text" id="visitTime" placeholder="Например, завтра в 14:00">
+        </div>
+        <button type="submit" class="btn btn-plum" style="width:100%;">Отправить в WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="lightbox" onclick="this.classList.remove('open')">
+    <img src="" alt="Просмотр фото" class="lightbox-img" id="lightboxImg">
+  </div>
+
+  <script>
+    document.querySelectorAll('.price-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.price-tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.price-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    const selected = new Map();
+    function updateSelectedBar() {
+      document.querySelectorAll('.price-checkbox').forEach(cb => {
+        const checked = selected.has(cb.dataset.service);
+        cb.checked = checked;
+        cb.closest('.price-row').classList.toggle('selected', checked);
+      });
+      const el = document.getElementById('selectedSummary');
+      if (selected.size === 0) {
+        el.innerHTML = 'Отметьте нужные услуги для заявки в WhatsApp';
+      } else {
+        const names = Array.from(selected.keys()).join(', ');
+        const sum = Array.from(selected.values()).reduce((a, b) => a + b, 0);
+        const sumText = sum > 0 ? ` • <strong>от ${sum.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ')} ₸</strong>` : '';
+        el.innerHTML = `Выбрано (${selected.size}): ${names}${sumText}`;
+      }
+    }
+
+    document.querySelectorAll('.price-checkbox').forEach(cb => {
+      cb.addEventListener('change', () => {
+        if (cb.checked) selected.set(cb.dataset.service, Number(cb.dataset.price));
+        else selected.delete(cb.dataset.service);
+        updateSelectedBar();
+      });
+    });
+
+    function bookSelected() {
+      if (selected.size === 0) {
+        openBooking('Консультация и запись в студию');
+        return;
+      }
+      const names = Array.from(selected.keys()).join(', ');
+      const sum = Array.from(selected.values()).reduce((a, b) => a + b, 0);
+      openBooking(sum > 0 ? `${names} (ориентир от ${sum.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ')} ₸)` : names);
+    }
+
+    function openBooking(service) {
+      document.getElementById('serviceInput').value = service || 'Консультация и запись';
+      document.getElementById('bookingModal').classList.add('open');
+    }
+    function closeBooking() { document.getElementById('bookingModal').classList.remove('open'); }
+    function submitBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const service = document.getElementById('serviceInput').value.trim();
+      const time = document.getElementById('visitTime').value.trim();
+      let msg = `Здравствуйте! Меня зовут ${name}. Хочу записаться в Saniya_probeauty на: ${service}.`;
+      if (time) msg += ` Удобное время: ${time}.`;
+      window.open(`https://wa.me/77775723685?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      closeBooking();
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+  </script>
+
+</body>
+</html>

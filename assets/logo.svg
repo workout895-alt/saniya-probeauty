@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Saniya_probeauty — студия перманентного макияжа">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0bd87"/>
+      <stop offset="1" stop-color="#b5844a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="47" fill="#3d282b"/>
+  <circle cx="48" cy="48" r="43.5" fill="none" stroke="url(#gold)" stroke-width="1.1" opacity="0.9"/>
+  <circle cx="48" cy="48" r="39" fill="none" stroke="url(#gold)" stroke-width="0.5" opacity="0.45"/>
+  <text x="48" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="url(#gold)">S</text>
+</svg>
